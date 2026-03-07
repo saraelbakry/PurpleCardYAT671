@@ -7,4 +7,5 @@ Our team is actively working on developing high-quality content and enhancing us
 
 **Purple Card Website**:
 [Purple Card](https://purple-cards.com/en)
-[Teamwork Drive Folder] (https://drive.google.com/file/d/18qSRfXwQaoxoh6HGJ1mcg9FCPKmiX__Y/view?usp=drive_link)
+
+[Teamwork Drive Folder] (https://drive.google.com/drive/folders/1dDjQC75iboveokD7OnlgMHRfbAFbWmAi)
